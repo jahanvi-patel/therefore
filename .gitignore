@@ -8,7 +8,6 @@
 /wp-content/debug.log
 /wp-config.php
 
-
 # Ignore WooCommerce transient files and logs
 /wp-content/plugins/woocommerce/logs/
 /wp-content/plugins/woocommerce/downloads/
