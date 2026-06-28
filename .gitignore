@@ -1,18 +1,19 @@
 # Ignore WordPress generated files and uploads
-upgrade/
-cache/
-backups/
-uploads/
-debug.log
-wp-config.php
-wp-admin/
-wp-includes/
+/wp-admin/
+/wp-includes/
+/wp-content/upgrade/
+/wp-content/cache/
+/wp-content/backups/
+/wp-content/uploads/
+/wp-content/debug.log
+/wp-config.php
+
 
 # Ignore WooCommerce transient files and logs
-plugins/woocommerce/logs/
-plugins/woocommerce/downloads/
-plugins/woocommerce/.idea/
-plugins/woocommerce/.DS_Store
+/wp-content/plugins/woocommerce/logs/
+/wp-content/plugins/woocommerce/downloads/
+/wp-content/plugins/woocommerce/.idea/
+/wp-content/plugins/woocommerce/.DS_Store
 
 # General ignores
 *.log
