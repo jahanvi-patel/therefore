@@ -1,0 +1,24 @@
+# Ignore WordPress generated files and uploads
+upgrade/
+cache/
+backups/
+uploads/
+debug.log
+wp-config.php
+wp-admin/
+wp-includes/
+
+# Ignore WooCommerce transient files and logs
+plugins/woocommerce/logs/
+plugins/woocommerce/downloads/
+plugins/woocommerce/.idea/
+plugins/woocommerce/.DS_Store
+
+# General ignores
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+node_modules/
+npm-debug.log
